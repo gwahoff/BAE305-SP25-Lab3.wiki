@@ -58,5 +58,15 @@ We measured the voltage across R4 with the DMM then short circuited the circuit 
 ## Results
 
 ## Discussion
+The goal of this lab was to learn how to solder properly, how to apply Kirchoff's voltage and current laws, and how to apply Thevenin's and superposition theorems to electrical circuits.
+
+In the first part of the lab we measured the current through each of the resistors. After doing this, we learned that the measured currents were in agreement with Kirchoff's Current Law because the current entering matched the current that is leaving. This is demonstrated in Table () in the results section.
+
+In the second part of this lab we measured the voltage across all the resistors and put both the measured voltage values and the calculated voltage values in Table () for comparison. After comparing the calculated and measured values, they are in agreement with Kirchoff's Voltage Law despite the values being slightly off. That difference can be due to the resistor tolerances, or user error. After calculating the power delivered and power dissipated, the total power dissipated is 15.45 V which is a little bit larger than the power supplied. 
+
+Finally we calculated RTH, IN, and VTH using circuit analysis. This was done using the equation V = IR. The results are shown in Table () above. The calculated values are with in a couple points from eachother with in tolerance which means they are in agreement with eachother. 
 
 ## Conclusion
+
+The aim of this lab was to learn more about Kirchoff and Thevenin Laws. This was done through comparison of measured and calculated values in different circuits. The most important take away from this is that the measured values should equal the caluclated values in both Kirchoff and Thevenin circuits. In addition to this, it is also important to knnow and understand that following Kirchoff's Laws, the voltage in must equal the voltage dissipated in the circuit. Finally, we learned how to solder corretcly and the importance of making sure the circuit is set up correctly or it can potentially damage the equipment we are using. 
+
