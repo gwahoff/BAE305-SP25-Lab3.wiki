@@ -1,4 +1,4 @@
-## Labratory Report for Lab 3 of BAE 305
+## Laboratory Report for Lab 3 of BAE 305
 
 ## Lab 3- For Good Measure: Basic Circuits
 By: Gretchen Wahoff and Jasmyne Huynh
@@ -7,9 +7,11 @@ Date: 2/16/26
 
 ## Introduction
 
+The goal of this lab is to verify Kirchhoff's voltage law (KVL), Kirchhoff's current law (KCL), and Thevenin's theorem on circuits soldered during the lab. The lab began with building a series circuit to learn proper soldering techniques. On that circuit, KCL was used to verify its measured current. The second part of the lab included working on a parallel circuit. On this circuit current and voltages were measured and compared to the calculated current and voltages from KCL and KVL. Lastly, on the same circuit, measured and calculated values were compared when a short circuit was created using Thevenin's theorem.
+
 ## Methods/ Tests
 
-The first objetcive of this lab is to learn how to solder a simple circuit using a solder protoboard. 
+The first objective of this lab is to learn how to solder a simple circuit using a solder protoboard. 
 
 Using the schematic provided in the lab document and pictured in Figure 1 below, a 1K, 2.2K, and 5.1K resistor were placed in series on the protoboard and then soldered into place. The finished product is shown in Figures 2 and 3 below. 
 
@@ -26,7 +28,7 @@ _Figure 2: Completed circuit on protoboard._
 
 _Figure 3: The back side of the protoboard showing the soldered resistors._
 
-Objective 2 is to analyze the circuit using Kirchoff's voltage and current laws and then apply Thevenin's and superposition theorems to the analysis of electrical circuits. 
+Objective 2 is to analyze the circuit using Kirchhoff's voltage and current laws and then apply Thevenin's and superposition theorems to the analysis of electrical circuits. 
 
 This was done by using the series circuit built on the protoboard. We measured the voltage drop across the resistors and the current running through circuit using a Digital Multimeter (DMM). The results from this reading are displayed in Table () the results section of this report. 
 
@@ -57,16 +59,40 @@ We measured the voltage across R4 with the DMM then short circuited the circuit 
 
 ## Results
 
+### Table 1. Series Circuit
+| Resistor (kOhm) | DMM  Resistance (kOhm) | DMM Voltage (V) |
+| :--- | --- | ---: |
+| 1 | 0.994 | 1.215 |
+| 2.2 | 2.197 | 2.685 | 
+| 5.1 | 4.991 | 6.094 | 
+
+When the series circuit was supplied with 10 volts and the actual equivalent resistance (Table 1) KCL said the circuit should have 1.22 mA of current. This was verified with the DMM measuring 1.23 mA.
+
+### Table 2. Voltage Comparison
+| Voltage | Measured Magnitude (V) | Calculated Voltages V=IR (V) |
+| :--- | --- | ---: |
+| V1 | 8.53 | 8.366 |
+| V2 | 1.108 | 1.156 |
+| V3 | 2.352 | 2.55 | 
+| V4 | 3.46 | 3.3 |
+
+### Table 3. Thevenin - Norton Equivalents
+| Variable | Measured | Calculated | 
+| :--- | --- | ---: |
+| Vth | 9.69 V | 9.74 V |
+| In | 2.51 mA | 2.50 mA | 
+|Rth/Rn | 3.88 kOhm | 3.86 kOhm | 
+
 ## Discussion
-The goal of this lab was to learn how to solder properly, how to apply Kirchoff's voltage and current laws, and how to apply Thevenin's and superposition theorems to electrical circuits.
+The goal of this lab was to learn how to solder properly, how to apply Kirchhoff's voltage and current laws, and how to apply Thevenin's and superposition theorems to electrical circuits.
 
-In the first part of the lab we measured the current through each of the resistors. After doing this, we learned that the measured currents were in agreement with Kirchoff's Current Law because the current entering matched the current that is leaving. This is demonstrated in Table () in the results section.
+In the first part of the lab we measured the current through each of the resistors. After doing this, we learned that the measured currents were in agreement with Kirchhoff's Current Law because the current entering matched the current that is leaving. This is demonstrated in Table 1 in the results section.
 
-In the second part of this lab we measured the voltage across all the resistors and put both the measured voltage values and the calculated voltage values in Table () for comparison. After comparing the calculated and measured values, they are in agreement with Kirchoff's Voltage Law despite the values being slightly off. That difference can be due to the resistor tolerances, or user error. After calculating the power delivered and power dissipated, the total power dissipated is 15.45 V which is a little bit larger than the power supplied. 
+In the second part of this lab we measured the voltage across all the resistors and put both the measured voltage values and the calculated voltage values in Table 2 for comparison. After comparing the calculated and measured values, they are in agreement with Kirchhoff's Voltage Law despite the values being slightly off. That difference can be due to the resistor tolerances, or user error. After calculating the power delivered and power dissipated, the total power dissipated is 15.45 V which is a little bit larger than the power supplied. 
 
-Finally we calculated RTH, IN, and VTH using circuit analysis. This was done using the equation V = IR. The results are shown in Table () above. The calculated values are with in a couple points from eachother with in tolerance which means they are in agreement with eachother. 
+Finally we calculated RTH, IN, and VTH using circuit analysis. This was done using the equation V = IR. The results are shown in Table 3 above. The calculated values are with in a couple points from each other with in tolerance which means they are in agreement with each other. 
 
 ## Conclusion
 
-The aim of this lab was to learn more about Kirchoff and Thevenin Laws. This was done through comparison of measured and calculated values in different circuits. The most important take away from this is that the measured values should equal the caluclated values in both Kirchoff and Thevenin circuits. In addition to this, it is also important to knnow and understand that following Kirchoff's Laws, the voltage in must equal the voltage dissipated in the circuit. Finally, we learned how to solder corretcly and the importance of making sure the circuit is set up correctly or it can potentially damage the equipment we are using. 
+The aim of this lab was to learn more about Kirchhoff and Thevenin Laws. This was done through comparison of measured and calculated values in different circuits. The most important take away from this is that the measured values should equal the calculated values in both Kirchhoff and Thevenin circuits. In addition to this, it is also important to know and understand that following Kirchhoff's Laws, the voltage in must equal the voltage dissipated in the circuit. Finally, we learned how to solder correctly and the importance of making sure the circuit is set up correctly or it can potentially damage the equipment we are using. 
 
