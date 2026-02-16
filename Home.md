@@ -30,7 +30,7 @@ _Figure 3: The back side of the protoboard showing the soldered resistors._
 
 Objective 2 is to analyze the circuit using Kirchhoff's voltage and current laws and then apply Thevenin's and superposition theorems to the analysis of electrical circuits. 
 
-This was done by using the series circuit built on the protoboard. We measured the voltage drop across the resistors and the current running through circuit using a Digital Multimeter (DMM). The results from this reading are displayed in Table () the results section of this report. 
+This was done by using the series circuit built on the protoboard. We measured the voltage drop across the resistors and the current running through circuit using a Digital Multimeter (DMM). The results from this reading are displayed in Table 2 the results section of this report. 
 
 After measuring voltage drop across the resistors in series we followed the schematic shown in Figure 4 to make a circuit in parallel on a regular breadboard. This was done using 4.7, 6.8, 15, 220, and 2.2 K ohm resistors. The completed prototype on the breadboard is shown in Figure 5.
 
@@ -42,7 +42,7 @@ _Figure 4: Schematic of the parallel circuit_
 
 _Figure 5: Parallel circuit constructed._
 
-From this, the current was measured through each resistor in the circuit using a DMM. the results of this are show in Table () in the results section of this report. Following this we measured the voltage drop across all the resistors and recorded our results in Table () in the results section. 
+From this, the current was measured through each resistor in the circuit using a DMM. The results of this are show in Table 1 in the results section of this report. Following this we measured the voltage drop across all the resistors and recorded our results in Table 2 in the results section. 
 
 The next step in the lab is to calculate the Thevenin and Norton Equivalence through the circuit. The circuit was set up by removing the 2.2 K ohm resistor, following the schematic in the lab document which is in Figures 6 and 7 below.
 
@@ -55,7 +55,7 @@ _Figure 6: Schematic for measuring Thevenin and Norton Equivalence._
 
 _Figure 7: Complete circuit built on a bread board._
 
-We measured the voltage across R4 with the DMM then short circuited the circuit using our DMM measuring the current. Following this measurement we also go the equivalent resistance for the whole circuit. All of these results are displayed in Table () in the results section of this report.
+We measured the voltage across R4 with the DMM then short circuited the circuit using our DMM measuring the current. Following this measurement we also go the equivalent resistance for the whole circuit. All of these results are displayed in Table 3 in the results section of this report.
 
 ## Results
 
