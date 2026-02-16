@@ -32,7 +32,7 @@ Objective 2 is to analyze the circuit using Kirchhoff's voltage and current laws
 
 This was done by using the series circuit built on the protoboard. We measured the voltage drop across the resistors and the current running through circuit using a Digital Multimeter (DMM). The results from this reading are displayed in Table 2 the results section of this report. 
 
-After measuring voltage drop across the resistors in series we followed the schematic shown in Figure 4 to make a circuit in parallel on a regular breadboard. This was done using 4.7, 6.8, 15, 220, and 2.2 K ohm resistors. The completed prototype on the breadboard is shown in Figure 5.
+After measuring voltage drop across the resistors in series we followed the schematic shown in Figure 4 to make a circuit in parallel on a regular breadboard. This was done using 4.7 K ohm, 6.8 K ohm, 15 K ohm, 220 K ohm, and 2.2 K ohm resistors. The completed prototype on the breadboard is shown in Figure 5.
 
 <img width="817" height="373" alt="image" src="https://github.com/user-attachments/assets/f5ca1fb4-eeb1-4348-82f7-99aba85584c5" />
 
@@ -42,7 +42,7 @@ _Figure 4: Schematic of the parallel circuit_
 
 _Figure 5: Parallel circuit constructed._
 
-From this, the current was measured through each resistor in the circuit using a DMM. The results of this are show in Table 1 in the results section of this report. Following this we measured the voltage drop across all the resistors and recorded our results in Table 2 in the results section. 
+From this, the current was measured through each resistor in the circuit using a DMM. The results of this are shown in Table 1 in the results section of this report. Following this we measured the voltage drop across all the resistors and recorded our results in Table 2 in the results section. 
 
 The next step in the lab is to calculate the Thevenin and Norton Equivalence through the circuit. The circuit was set up by removing the 2.2 K ohm resistor, following the schematic in the lab document which is in Figures 6 and 7 below.
 
@@ -55,7 +55,7 @@ _Figure 6: Schematic for measuring Thevenin and Norton Equivalence._
 
 _Figure 7: Complete circuit built on a bread board._
 
-We measured the voltage across R4 with the DMM then short circuited the circuit using our DMM measuring the current. Following this measurement we also go the equivalent resistance for the whole circuit. All of these results are displayed in Table 3 in the results section of this report.
+We measured the voltage across R4 with the DMM then short circuited the circuit using our DMM measuring the current. Following this measurement we also got the equivalent resistance for the whole circuit. All of these results are displayed in Table 3 in the results section of this report.
 
 ## Results
 
@@ -88,11 +88,11 @@ The goal of this lab was to learn how to solder properly, how to apply Kirchhoff
 
 In the first part of the lab we measured the current through each of the resistors. After doing this, we learned that the measured currents were in agreement with Kirchhoff's Current Law because the current entering matched the current that is leaving. This is demonstrated in Table 1 in the results section.
 
-In the second part of this lab we measured the voltage across all the resistors and put both the measured voltage values and the calculated voltage values in Table 2 for comparison. After comparing the calculated and measured values, they are in agreement with Kirchhoff's Voltage Law despite the values being slightly off. That difference can be due to the resistor tolerances, or user error. After calculating the power delivered and power dissipated, the total power dissipated is 15.45 V which is a little bit larger than the power supplied. 
+In the second part of this lab we measured the voltage across all the resistors and put both the measured voltage values and the calculated voltage values in Table 2 for comparison. After comparing the calculated and measured values, they are in agreement with Kirchhoff's Voltage Law despite the values being slightly off. That difference can be due to the resistor tolerances, or user error. After calculating the power delivered and power dissipated, the total power dissipated is 15.45 V which is a little bit larger than the power supplied, but still with in range to be considered allowed. 
 
-Finally we calculated RTH, IN, and VTH using circuit analysis. This was done using the equation V = IR. The results are shown in Table 3 above. The calculated values are with in a couple points from each other with in tolerance which means they are in agreement with each other. 
+Finally we calculated RTH, IN, and VTH using circuit analysis. This was done using the equation V = IR. The results are shown in Table 3 above. The calculated values are with in a couple points from each other, still with in tolerance which means they are in agreement with each other. 
 
 ## Conclusion
 
-The aim of this lab was to learn more about Kirchhoff and Thevenin Laws. This was done through comparison of measured and calculated values in different circuits. The most important take away from this is that the measured values should equal the calculated values in both Kirchhoff and Thevenin circuits. In addition to this, it is also important to know and understand that following Kirchhoff's Laws, the voltage in must equal the voltage dissipated in the circuit. Finally, we learned how to solder correctly and the importance of making sure the circuit is set up correctly or it can potentially damage the equipment we are using. 
+The aim of this lab was to deepen our understanding of Kirchhoff and Thevenin's Laws by comparing measured and calculated values in different circuits. The most important takeaway is that measured values should closely match calculated values in both Kirchhoff and Thevenin circuits. It is also important to understand that, according to  Kirchhoff's Laws, the voltage entering a circuit must equal the voltage dissipated within it. In addition, we learned the importantce of Thevenin's theorem which simplifies complex circuits to allow for easier evaluation. Finally, we gained hands on experience with proper soldering techniques and learned the importance of correctly assembling a circuit as improper set up can potentially damage the equipment we are using. 
 
